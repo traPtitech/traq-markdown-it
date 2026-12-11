@@ -291,6 +291,7 @@ $link-highlight-background-color: #faffad !default;
     color: $link-text-color;
     background-color: $link-background-color;
     font-weight: bold;
+    white-space: nowrap;
   }
   .message-user-link-highlight,
   .message-group-link-highlight {
